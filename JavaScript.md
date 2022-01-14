@@ -7,3 +7,20 @@
 
 # addeventListener
 * ブラウザAPIでJavascritの機能ではない
+
+# 暗黙的型変換
+* プログラムが勝手に型をいい感じに変換してくれる
+* なんのため：データ型を意識しなくてもプログラムが書けるように
+* if文条件式→データを真偽値に変換
+
+# 真偽値の判定
+* falseになる
+> false
+On
+undefined
+NaN
+null
+null
+0
+""（空文字）
+* それ以外はすべてtrue
