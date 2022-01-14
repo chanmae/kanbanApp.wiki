@@ -27,7 +27,7 @@ null
 
 # ローカルストレージ
 * ブラウザの情報をストレージに保存する
-* JavaScriptで持っている配列をJSON形式に変換して、ストレージに保存する
+* JavaScriptで持っている配列をJSON形式(文字列)に変換して、ストレージに保存する
 > 例）localStrage.setItem("todos",JSON.stringfy(todos));←keyとvalueでもつ
-* ストレージから取り出すときは、配列に変換する
+* ストレージから取り出すときは、配列（オブジェクト）に変換する
 > 例）JSON.parse(localStrage.getItem("todos"));
