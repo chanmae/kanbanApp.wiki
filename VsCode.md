@@ -1,4 +1,3 @@
-# VsCode
 ## おすすめ拡張機能
 * LiveServer
 
