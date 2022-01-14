@@ -30,4 +30,4 @@ null
 * JavaScriptで持っている配列をJSON形式に変換して、ストレージに保存する
 > 例）localStrage.setItem("todos",JSON.stringfy(todos));←keyとvalueでもつ
 * ストレージから取り出すときは、配列に変換する
-> 例）JSON.parse(localStrage.getItem("tosdos"));
+> 例）JSON.parse(localStrage.getItem("todos"));
