@@ -35,3 +35,7 @@ template
 <input type="button" value="削除">
 </div>
 ```
+
+### Vueインスタンスのマウント
+Vue.jsの処理は、VueインスタンスをDOM要素にマウントするところから始まる。
+マウントとは、既存のDOM要素をVue.jsが生成するDOM要素に置き換えること。
